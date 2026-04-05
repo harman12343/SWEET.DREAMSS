@@ -1,0 +1,263 @@
+/* --- RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f3f6fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(90deg, #d6eaf8, #e8daef);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Georgia', serif;
+    font-size: 2.5em;
+    color: #4a3f6f;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: #4a3f6f;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2e86c1;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #4a3f6f;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+/* --- GALLERIA --- */
+.galleria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.galleria-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.galleria-item img {
+    width: 100%;
+    display: block;
+    transition: transform 0.3s;
+}
+
+.galleria-item:hover img {
+    transform: scale(1.1);
+}
+
+.galleria-item .descrizione {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.galleria-item:hover .descrizione {
+    opacity: 1;
+}
+
+/* --- CONFIGURATORE 3D --- */
+.configuratore-3d {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.anteprima-3d {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+}
+
+.torta-3d {
+    position: relative;
+    width: 200px;
+    margin: auto;
+    perspective: 800px;
+}
+
+.torta-3d .strato {
+    width: 100%;
+    height: 60px;
+    margin: 0 auto 10px auto;
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s;
+}
+
+.torta-3d .strato::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    border-radius: inherit;
+    background-image: url('../img/decorazioni/fiori.png');
+    background-size: cover;
+}
+
+.opzioni-3d {
+    flex: 1;
+    min-width: 250px;
+}
+
+.opzioni-3d h3 {
+    margin-top: 10px;
+}
+
+.opzioni-3d label {
+    display: block;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+/* --- FORM --- */
+form {
+    margin-top: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+    background-color: #4a3f6f;
+    color: #fff;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #2e86c1;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #d6eaf8;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .configuratore-3d {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+.story-block {
+    margin: 20px 0;
+    padding: 15px 20px;
+    border-left: 5px solid #6a0dad;
+    background-color: #f9f4ff;
+    border-radius: 6px;
+}
+
+/* Titolo anno */
+.story-block h3 {
+    margin-top: 0;
+    color: #6a0dad;
+}
+
+/* Lista */
+.story-block ul {
+    padding-left: 20px;
+}
+
+.contact-block {
+    background-color: #f9f4ff;
+    border-left: 5px solid #6a0dad;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 8px;
+}
+
+.contact-block h3 {
+    margin-top: 0;
+    color: #6a0dad;
+}
+
+.contact-block a {
+    color: #6a0dad;
+    text-decoration: none;
+}
+
+.contact-block a:hover {
+    text-decoration: underline;
+}
+
+/* Immagine */
+.image-block {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.image-block img {
+    width: 80%;
+    max-width: 500px;
+    border-radius: 12px;
+}
+.img-special {
+    border-radius:20px;
+}
